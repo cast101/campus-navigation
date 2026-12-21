@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file>images/campus_map.png</file>
+    </qresource>
+</RCC>

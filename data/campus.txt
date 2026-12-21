@@ -1,0 +1,589 @@
+# 中国石油大学（华东）唐岛湾校区 · 校园导航数据
+# 坐标原点为平面图左上角，x 向右、y 向下.md
+# 说明：学生公寓只建模 19 号学生公寓；其他楼座按校园地标/教学建筑建模。
+# 道路字段：distance 为高德地图实测步行距离（米），walk_time = ceil(distance / walk_speed)，walk_speed=1.2m/s，bike 为 1 表示可骑行。
+[map]
+name       = 中国石油大学（华东）唐岛湾校区
+walk_speed = 1.2
+bike_speed = 4.0
+[place]
+id       = 1
+name     = 南门
+category = 校门
+x        = 491
+y        = 577
+intro    = 校园中轴线南端的主入口，正对创造太阳广场，是来访者最常用的集合点。
+[place]
+id       = 2
+name     = 北门
+category = 校门
+x        = 691
+y        = 36
+intro    = 校园北侧出入口，紧邻讲堂群，适合从北面到校的师生通行。
+[place]
+id       = 3
+name     = 西北门
+category = 校门
+x        = 247
+y        = 41
+intro    = 校园西北侧出入口，靠近体育馆、游泳馆和玉兰苑。
+[place]
+id       = 4
+name     = 19号学生公寓
+category = 宿舍
+x        = 330
+y        = 459
+intro    = 本科生公寓，位于校园中部偏西，靠近综合实验楼与荟萃苑，是本次导航的默认出发点。
+[place]
+id       = 5
+name     = 校医院
+category = 服务设施
+x        = 53
+y        = 225
+intro    = 校园西侧医疗点，提供门诊与基本医疗服务，靠近游泳馆和体育馆。
+[place]
+id       = 6
+name     = 游泳馆
+category = 体育场馆
+x        = 56
+y        = 73
+intro    = 校园西北角的室内游泳馆，紧邻体育馆和副馆。
+[place]
+id       = 7
+name     = 体育馆
+category = 体育场馆
+x        = 148
+y        = 103
+intro    = 校园西北部的大型综合体育馆，可举办篮球、排球、羽毛球等室内赛事。
+[place]
+id       = 8
+name     = 基础实验楼
+category = 实验楼
+x        = 491
+y        = 202
+intro    = 公共基础实验教学区，靠近讲堂群、图书馆和求索园。
+[place]
+id       = 9
+name     = 图书馆
+category = 图书馆
+x        = 399
+y        = 248
+intro    = 老图书馆，位于子元广场北侧，是学生自习和借阅的主要场所。
+[place]
+id       = 10
+name     = 新图书馆
+category = 图书馆
+x        = 830
+y        = 349
+intro    = 校园东侧的新馆，靠近小黄山，馆内设有阅览区与研讨空间。
+[place]
+id       = 11
+name     = 南教楼
+category = 教学楼
+x        = 557
+y        = 410
+intro    = 校园中部偏南的公共教学楼，是公共课的主要上课地点。
+[place]
+id       = 12
+name     = 文理楼
+category = 教学楼
+x        = 557
+y        = 512
+intro    = 南教楼南侧的办公楼，学校文科与理科各学院所在地。
+[place]
+id       = 13
+name     = 逸夫楼
+category = 教学楼
+x        = 388
+y        = 523
+intro    = 创造太阳广场西南侧的教学楼，靠近工科楼群。
+[place]
+id       = 14
+name     = 综合实验楼
+category = 实验楼
+x        = 300
+y        = 474
+intro    = 综合性实验教学场地，位于 19 号学生公寓南侧。
+[place]
+id       = 15
+name     = 工科楼A座
+category = 教学楼
+x        = 303
+y        = 526
+intro    = 工科楼群最东侧楼座，与逸夫楼、综合实验楼相邻。
+[place]
+id       = 16
+name     = 工科楼B座
+category = 教学楼
+x        = 237
+y        = 526
+intro    = 工科楼群中的 B 座，与工科楼 A、C 座通过连廊相接。
+[place]
+id       = 17
+name     = 工科楼C座
+category = 教学楼
+x        = 170
+y        = 526
+intro    = 工科楼群中的 C 座，靠近校园西南侧公寓区域。
+[place]
+id       = 18
+name     = 工科楼D座
+category = 教学楼
+x        = 105
+y        = 526
+intro    = 工科楼群最西侧楼座，靠近校园西侧生活区。
+[place]
+id       = 19
+name     = 工科楼E座
+category = 教学楼
+x        = 659
+y        = 526
+intro    = 校园东南部的工科教学楼，靠近唐岛湾餐厅和文理楼。
+[place]
+id       = 20
+name     = 讲堂群
+category = 教学楼
+x        = 705
+y        = 160
+intro    = 由西环、东环、西廊、东廊和南堂组成的讲堂群，是大型报告与公共课的集中地。
+[place]
+id       = 21
+name     = 玉兰苑
+category = 食堂
+x        = 293
+y        = 214
+intro    = 图书馆西侧的餐厅，靠近教学楼、大学生活动中心与图书馆。
+[place]
+id       = 22
+name     = 荟萃苑
+category = 食堂
+x        = 240
+y        = 348
+intro    = 荟萃广场南侧餐厅，靠近 19 号学生公寓、校医院与综合实验楼。
+[place]
+id       = 23
+name     = 唐岛湾餐厅
+category = 食堂
+x        = 650
+y        = 425
+intro    = 校园东南部的餐厅，靠近南教楼、文理楼和工科楼E座。
+[place]
+id       = 24
+name     = 创造太阳
+category = 景观
+x        = 478
+y        = 475
+intro    = 校园中心雕塑广场，南北中轴与东西轴的交汇点，常作为集合地标。
+[place]
+id       = 25
+name     = 求索园
+category = 景观
+x        = 633
+y        = 323
+intro    = 南教楼东北侧的绿地，连接南教楼、基础实验楼与新图书馆。
+[place]
+id       = 26
+name     = 小黄山
+category = 景观
+x        = 936
+y        = 305
+intro    = 校园东侧的山体绿地，有步道与休憩空间，靠近新图书馆。
+[place]
+id       = 27
+name     = 大学生活动中心
+category = 文化设施
+x        = 351
+y        = 188
+intro    = 学生社团活动、报告厅与校园文化活动的集中场所。
+[place]
+id       = 28
+name     = 子元广场
+category = 景观
+x        = 460
+y        = 308
+intro    = 图书馆南侧的校园广场，位于校园中轴线上，连接图书馆与创造太阳。
+# 道路1：南门—文理楼 高德地图实测步行
+[road]
+u         = 1
+v         = 12
+distance  = 156
+walk_time = 130
+bike      = 1
+# 道路2：南门—逸夫楼 高德地图实测步行
+[road]
+u         = 1
+v         = 13
+distance  = 164
+walk_time = 137
+bike      = 1
+# 道路3：南门—工科楼E座 高德地图实测步行
+[road]
+u         = 1
+v         = 19
+distance  = 312
+walk_time = 260
+bike      = 1
+# 道路4：南门—创造太阳 高德地图实测步行
+[road]
+u         = 1
+v         = 24
+distance  = 210
+walk_time = 175
+bike      = 0
+# 道路5：北门—讲堂群 高德地图实测步行
+[road]
+u         = 2
+v         = 20
+distance  = 118
+walk_time = 99
+bike      = 1
+# 道路6：西北门—游泳馆 高德地图实测步行
+[road]
+u         = 3
+v         = 6
+distance  = 182
+walk_time = 152
+bike      = 1
+# 道路7：西北门—体育馆 高德地图实测步行
+[road]
+u         = 3
+v         = 7
+distance  = 112
+walk_time = 94
+bike      = 1
+# 道路8：西北门—玉兰苑 高德地图实测步行
+[road]
+u         = 3
+v         = 21
+distance  = 168
+walk_time = 140
+bike      = 1
+# 道路9：19号学生公寓—图书馆 高德地图实测步行
+[road]
+u         = 4
+v         = 9
+distance  = 214
+walk_time = 179
+bike      = 1
+# 道路10：19号学生公寓—综合实验楼 高德地图实测步行
+[road]
+u         = 4
+v         = 14
+distance  = 32
+walk_time = 27
+bike      = 1
+# 道路11：19号学生公寓—玉兰苑 高德地图实测步行
+[road]
+u         = 4
+v         = 21
+distance  = 236
+walk_time = 197
+bike      = 1
+# 道路12：19号学生公寓—荟萃苑 高德地图实测步行
+[road]
+u         = 4
+v         = 22
+distance  = 138
+walk_time = 115
+bike      = 1
+# 道路13：19号学生公寓—创造太阳 高德地图实测步行
+[road]
+u         = 4
+v         = 24
+distance  = 142
+walk_time = 119
+bike      = 0
+# 道路14：19号学生公寓—子元广场 高德地图实测步行
+[road]
+u         = 4
+v         = 28
+distance  = 191
+walk_time = 160
+bike      = 1
+# 道路15：校医院—游泳馆 高德地图实测步行
+[road]
+u         = 5
+v         = 6
+distance  = 141
+walk_time = 118
+bike      = 1
+# 道路16：校医院—体育馆 高德地图实测步行
+[road]
+u         = 5
+v         = 7
+distance  = 148
+walk_time = 124
+bike      = 1
+# 道路17：校医院—工科楼D座 高德地图实测步行
+[road]
+u         = 5
+v         = 18
+distance  = 288
+walk_time = 240
+bike      = 1
+# 道路18：校医院—荟萃苑 高德地图实测步行
+[road]
+u         = 5
+v         = 22
+distance  = 212
+walk_time = 177
+bike      = 1
+# 道路19：游泳馆—体育馆 高德地图实测步行
+[road]
+u         = 6
+v         = 7
+distance  = 91
+walk_time = 76
+bike      = 1
+# 道路20：体育馆—玉兰苑 高德地图实测步行
+[road]
+u         = 7
+v         = 21
+distance  = 174
+walk_time = 145
+bike      = 1
+# 道路21：体育馆—大学生活动中心 高德地图实测步行
+[road]
+u         = 7
+v         = 27
+distance  = 211
+walk_time = 176
+bike      = 1
+# 道路22：基础实验楼—图书馆 高德地图实测步行
+[road]
+u         = 8
+v         = 9
+distance  = 102
+walk_time = 85
+bike      = 1
+# 道路23：基础实验楼—讲堂群 高德地图实测步行
+[road]
+u         = 8
+v         = 20
+distance  = 204
+walk_time = 170
+bike      = 1
+# 道路24：基础实验楼—求索园 高德地图实测步行
+[road]
+u         = 8
+v         = 25
+distance  = 178
+walk_time = 149
+bike      = 1
+# 道路25：基础实验楼—大学生活动中心 高德地图实测步行
+[road]
+u         = 8
+v         = 27
+distance  = 133
+walk_time = 111
+bike      = 0
+# 道路26：图书馆—南教楼 高德地图实测步行
+[road]
+u         = 9
+v         = 11
+distance  = 216
+walk_time = 180
+bike      = 1
+# 道路27：图书馆—玉兰苑 高德地图实测步行
+[road]
+u         = 9
+v         = 21
+distance  = 106
+walk_time = 89
+bike      = 0
+# 道路28：图书馆—荟萃苑 高德地图实测步行
+[road]
+u         = 9
+v         = 22
+distance  = 179
+walk_time = 150
+bike      = 1
+# 道路29：图书馆—大学生活动中心 高德地图实测步行
+[road]
+u         = 9
+v         = 27
+distance  = 76
+walk_time = 64
+bike      = 1
+# 道路30：图书馆—子元广场 高德地图实测步行
+[road]
+u         = 9
+v         = 28
+distance  = 81
+walk_time = 68
+bike      = 0
+# 道路31：新图书馆—讲堂群 高德地图实测步行
+[road]
+u         = 10
+v         = 20
+distance  = 213
+walk_time = 178
+bike      = 1
+# 道路32：新图书馆—唐岛湾餐厅 高德地图实测步行
+[road]
+u         = 10
+v         = 23
+distance  = 184
+walk_time = 154
+bike      = 1
+# 道路33：新图书馆—求索园 高德地图实测步行
+[road]
+u         = 10
+v         = 25
+distance  = 189
+walk_time = 158
+bike      = 0
+# 道路34：新图书馆—小黄山 高德地图实测步行
+[road]
+u         = 10
+v         = 26
+distance  = 112
+walk_time = 94
+bike      = 0
+# 道路35：南教楼—文理楼 高德地图实测步行
+[road]
+u         = 11
+v         = 12
+distance  = 96
+walk_time = 80
+bike      = 1
+# 道路36：南教楼—唐岛湾餐厅 高德地图实测步行
+[road]
+u         = 11
+v         = 23
+distance  = 91
+walk_time = 76
+bike      = 1
+# 道路37：南教楼—创造太阳 高德地图实测步行
+[road]
+u         = 11
+v         = 24
+distance  = 97
+walk_time = 81
+bike      = 1
+# 道路38：南教楼—求索园 高德地图实测步行
+[road]
+u         = 11
+v         = 25
+distance  = 113
+walk_time = 95
+bike      = 1
+# 道路39：南教楼—子元广场 高德地图实测步行
+[road]
+u         = 11
+v         = 28
+distance  = 134
+walk_time = 112
+bike      = 1
+# 道路40：文理楼—工科楼E座 高德地图实测步行
+[road]
+u         = 12
+v         = 19
+distance  = 101
+walk_time = 85
+bike      = 1
+# 道路41：文理楼—创造太阳 高德地图实测步行
+[road]
+u         = 12
+v         = 24
+distance  = 86
+walk_time = 72
+bike      = 1
+# 道路42：逸夫楼—综合实验楼 高德地图实测步行
+[road]
+u         = 13
+v         = 14
+distance  = 95
+walk_time = 79
+bike      = 1
+# 道路43：逸夫楼—工科楼A座 高德地图实测步行
+[road]
+u         = 13
+v         = 15
+distance  = 80
+walk_time = 67
+bike      = 1
+# 道路44：逸夫楼—创造太阳 高德地图实测步行
+[road]
+u         = 13
+v         = 24
+distance  = 96
+walk_time = 80
+bike      = 0
+# 道路45：综合实验楼—工科楼A座 高德地图实测步行
+[road]
+u         = 14
+v         = 15
+distance  = 49
+walk_time = 41
+bike      = 1
+# 道路46：综合实验楼—荟萃苑 高德地图实测步行
+[road]
+u         = 14
+v         = 22
+distance  = 132
+walk_time = 110
+bike      = 1
+# 道路47：工科楼A座—工科楼B座 高德地图实测步行
+[road]
+u         = 15
+v         = 16
+distance  = 64
+walk_time = 54
+bike      = 1
+# 道路48：工科楼B座—工科楼C座 高德地图实测步行
+[road]
+u         = 16
+v         = 17
+distance  = 63
+walk_time = 53
+bike      = 1
+# 道路49：工科楼C座—工科楼D座 高德地图实测步行
+[road]
+u         = 17
+v         = 18
+distance  = 66
+walk_time = 55
+bike      = 1
+# 道路50：工科楼E座—唐岛湾餐厅 高德地图实测步行
+[road]
+u         = 19
+v         = 23
+distance  = 95
+walk_time = 79
+bike      = 1
+# 道路51：讲堂群—求索园 高德地图实测步行
+[road]
+u         = 20
+v         = 25
+distance  = 169
+walk_time = 141
+bike      = 1
+# 道路52：玉兰苑—荟萃苑 高德地图实测步行
+[road]
+u         = 21
+v         = 22
+distance  = 137
+walk_time = 115
+bike      = 1
+# 道路53：玉兰苑—大学生活动中心 高德地图实测步行
+[road]
+u         = 21
+v         = 27
+distance  = 59
+walk_time = 50
+bike      = 1
+# 道路54：唐岛湾餐厅—文理楼 高德地图实测步行
+[road]
+u         = 23
+v         = 12
+distance  = 122
+walk_time = 102
+bike      = 1
+# 道路55：创造太阳—子元广场 高德地图实测步行
+[road]
+u         = 24
+v         = 28
+distance  = 158
+walk_time = 132
+bike      = 0
